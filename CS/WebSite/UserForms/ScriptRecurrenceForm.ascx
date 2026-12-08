@@ -1,7 +1,7 @@
 <%@ Control Language="C#" AutoEventWireup="true" CodeFile="ScriptRecurrenceForm.ascx.cs" Inherits="UserForms_ScriptRecurrenceForm" %>
-<%@ Register Assembly="DevExpress.Web.v15.2" Namespace="DevExpress.Web"
+<%@ Register Assembly="DevExpress.Web.v26.2" Namespace="DevExpress.Web"
     TagPrefix="dxe" %>
-<%@ Register Assembly="DevExpress.Web.ASPxScheduler.v15.2" Namespace="DevExpress.Web.ASPxScheduler.Controls"
+<%@ Register Assembly="DevExpress.Web.ASPxScheduler.v26.2" Namespace="DevExpress.Web.ASPxScheduler.Controls"
     TagPrefix="dxwschsc" %>
 <div id="mainDiv">
 <table>
